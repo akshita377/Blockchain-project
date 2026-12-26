@@ -1,0 +1,8 @@
+# Reference configuration based on supplied Practice 3 instructions.
+# Use these values when creating a private MultiChain in a MultiChain installation.
+# This file is a coursework template, not a live blockchain configuration.
+
+chain-description = DecentraBid Private Auction Network
+anyone-can-connect = true
+initial-block-reward = 286730
+minimum-relay-fee = 130
